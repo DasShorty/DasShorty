@@ -12,7 +12,7 @@
 
 <br clear="both">
 
-<div align="center">
- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dasshorty&theme=dark&show_icons=true&hide_border=true&layout=compact" alt="dasshorty's GitHub Stats" height="160" />
- <img src="https://github-readme-stats.vercel.app/api?username=dasshorty&theme=dark&show_icons=true&hide_border=true&count_private=true" alt="dasshorty's GitHub Stats" height="160"/>
-</div>
+###
+
+I'm a 19 year old developer in apprenticeship.
+Developing software for the public sector – currently working on koda => custom data management software extension for the Joomla 6 CMS system
