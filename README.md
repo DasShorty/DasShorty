@@ -15,4 +15,4 @@
 ###
 
 I'm a 19 year old developer in apprenticeship.
-Developing software for the public sector – currently working on koda => custom data management software extension for the Joomla 6 CMS system
+Developing software for the public sector
